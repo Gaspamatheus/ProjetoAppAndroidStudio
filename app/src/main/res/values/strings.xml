@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Bloco de Notas</string>
+    <string name="add_note">Adicionar nota</string>
+    <string name="save">Salvar</string>
+</resources>
